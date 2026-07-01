@@ -1,2 +1,3 @@
 # first-demo
-its is an demo git repo
+its is an demo git hub repo .
+author - parv 
