@@ -1,4 +1,4 @@
 # first-demo
 its is an demo git hub repo .
 <br> 
-author - parv 
+author - parv jain (demo)
